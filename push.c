@@ -23,26 +23,24 @@ int *push(int *arr, int *size, int value)
 int main(void)
 {
     int nums[] = {5, 4, 3, 2, 1};
-    // int arr[] = {5, 4, 3, 2, 1};
     int size = sizeof(nums) / sizeof(nums[0]);
-    int *arr = malloc(size * sizeof(*arr));
 
-    // push(arr, size, 6);
+    int *arr = malloc(size * sizeof(*arr));
 
     for (int i = 0; i < size + 1; ++i)
     {
         arr[i] = nums[i];
     }
 
+    //
     arr = push(arr, &size, 6);
-
-    printf("\n");
+    printf("[ ");
     for (int i = 0; i < size; ++i)
     {
         printf("%d ", arr[i]);
     }
-    printf("\n");
-    printf("%d", size);
+    printf("]\n");
+    printf("Size: %d\n", size);
     //
 
     free(arr);
