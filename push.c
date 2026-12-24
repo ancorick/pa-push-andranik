@@ -27,7 +27,7 @@ int main(void)
 
     int *arr = malloc(size * sizeof(*arr));
 
-    for (int i = 0; i < size + 1; ++i)
+    for (int i = 0; i < size; ++i)
     {
         arr[i] = nums[i];
     }
